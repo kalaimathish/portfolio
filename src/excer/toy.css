@@ -1,0 +1,49 @@
+*{
+    box-sizing:border-box;
+}
+body{
+    font-family: 'Times New Roman', Times, serif;
+}
+#root{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    min-height: 100vh;
+    margin: 0;
+
+}
+h3{
+margin: 10px 0;
+}
+h6{
+    flex: 1;
+    margin-left: auto;
+}
+.card-container{
+    background-color:#353b48 ;
+    border-radius: 5px;
+    box-shadow: 0px 10px 20px -10px  rgba(0, 0,0, 0.75);
+    color: #b3b8cd;
+    padding-top: 30px;
+    width: 350px;
+    max-width: 100%;
+    text-align: center;
+    position: relative;
+}
+.pro{
+    color: azure;
+    background-color: rgb(0, 183, 255);
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 3px;
+    padding: 3px 7px;
+    position: absolute;
+    top: 30px;
+    left: 10px;
+}
+img{
+    border-radius: 50px;
+    border: 1px solid red;
+}

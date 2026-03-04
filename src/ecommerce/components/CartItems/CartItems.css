@@ -1,0 +1,19 @@
+
+ .carticon-product-icon {
+  height: 62px;
+}
+
+.carticon-remove-icon {
+  width: 20px;
+  cursor: pointer;
+}
+
+.cartitems-promobox input {
+  border: none;
+  background: #eaeaea;
+}
+
+.cartitems-promobox button {
+  background: black;
+  color: white;
+}

@@ -1,0 +1,22 @@
+.product-image {
+  height: 250px;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 0.5rem;
+}
+
+.card-title {
+  font-size: 1rem;
+  min-height: 48px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.card {
+  transition: transform 0.3s
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+}

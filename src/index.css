@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*{
+  margin: 0;
+}
+body {
+  font-family: 'inter';
+ -webkit-font-smoothing:antialiased;
+ -moz-osx-font-smoothing:grayscale;
+  margin: 0;
+  
+}

@@ -1,0 +1,33 @@
+.conc{
+    box-sizing: border-box;
+    background-color: aquamarine;
+}
+input [type=text],textarea {
+    width: 100%;
+    padding: 13px;
+    border-bottom: 1px solid #cccc;
+
+}
+.container{
+    padding: 10px;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+    
+}
+button[type=submit]{
+    background-color: rgb(193, 127, 255);
+    color: white;
+    padding: 12px 20px;
+    cursor: pointer;
+    float: right;
+}
+
+button[type=submit]:hover{
+    background-color: blue;
+}
+.address{
+    font-size: 20px;
+  padding-left: 20px;
+}
